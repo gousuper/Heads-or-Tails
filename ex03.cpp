@@ -23,9 +23,9 @@ int main(){
     }
     cout<<"Heads: "<<count<<", Tails: "<<(3-count)<<endl;
     if(count >= 2){
-        cout<<"You won\n";
+        cout<<s<<" won\n";
     }else{
-        cout<<"You lose\n";
+        cout<<s<<" lose\n";
     }
     return(0);
 }
